@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data & hasil (PadChest-GR, lisensi BIMCV: jangan di-commit)
+padchest_gr/
+work/
+work_modal/
+results/
+*.tar
+*.pt
+*.pth
+*.pkl
+*.parquet
+*.safetensors
+
+# Lingkungan
+.venv/
+venv/
+.env
